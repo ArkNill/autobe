@@ -30,7 +30,7 @@
   "dependencies": {
     "@autobe/interface": "workspace:^",
     "@tailwindcss/postcss": "^4.1.13",
-    "next": "^15.1.0",
+    "next": "^15.5.18",
     "nextra": "^4.2.17",
     "nextra-theme-blog": "^4.2.17",
     "nextra-theme-docs": "^4.2.17",
